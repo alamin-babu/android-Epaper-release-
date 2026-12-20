@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.3.7",
+  "versionCode": 28,
+  "versionName": "1.3.8",
   "apkUrl": "https://github.com/alamin-babu/android-Epaper-release-/raw/main/Potrika.apk",
-  "releaseNotes": "• Enhanced Library Organization: Category Filter Tabs (Newspapers, Editorials, Magazines, Books, International)\n• Instant search bar across saved titles & publication dates\n• Multi-select batch actions (Batch Delete, Batch Share, Select All)\n• Custom sorting (Newest, Oldest, Name A-Z, File Size Largest/Smallest)\n• Reading progress indicators with resume page badges",
+  "releaseNotes": "• Direct epaper.prothomalo.com primary downloader with full-resolution image extraction\n• Cloud server fallback & link retry support for Prothom Alo and TBS (matching Bonik Barta)\n• Editorial downloader fallback support for Prothom Alo and TBS News",
   "forceUpdate": false
 }

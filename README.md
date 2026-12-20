@@ -3,7 +3,7 @@
 Official release repository for Bangladesh ePapers Downloader & Reader.
 
 ## Latest Release
-- **Version:** v1.3.7 (Build 27)
+- **Version:** v1.3.8 (Build 28)
 - **APK Download:** [Download Potrika.apk](https://github.com/alamin-babu/android-Epaper-release-/raw/main/Potrika.apk)
 - **Update Manifest:** [version.json](https://raw.githubusercontent.com/alamin-babu/android-Epaper-release-/main/version.json)
 
