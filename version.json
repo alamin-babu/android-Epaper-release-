@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.3.9",
+  "versionCode": 30,
+  "versionName": "1.4.0",
   "apkUrl": "https://github.com/alamin-babu/android-Epaper-release-/raw/main/Potrika.apk",
-  "releaseNotes": "• Accurate Prothom Alo editorial page detection (অভিমত– বিশ্লেষণ & মতামত) without news page fallback\n• Direct epaper.prothomalo.com primary downloader with full-resolution image extraction\n• Cloud server fallback & link retry support for Prothom Alo and TBS (matching Bonik Barta)",
+  "releaseNotes": "• Daily English Vocabulary studio with cloud sync, quiz, match & pending-edition notice\n• Updated Editorial scraper (no-API Daily Star XML, sharper Prothom Alo detection, ~50% smaller PDFs)\n• Enhanced Home hub, compact 5-tab bottom navigation & streamlined Profile with live Support/Sync\n• Daily telemetry tracking & upgraded security (R8 full obfuscation, TLS cert pinning, proxy bypass)",
   "forceUpdate": false
 }
