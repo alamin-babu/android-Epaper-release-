@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.4.0",
+  "versionCode": 31,
+  "versionName": "1.4.1",
   "apkUrl": "https://github.com/alamin-babu/android-Epaper-release-/raw/main/Potrika.apk",
-  "releaseNotes": "• Daily English Vocabulary studio with cloud sync, quiz, match & pending-edition notice\n• Updated Editorial scraper (no-API Daily Star XML, sharper Prothom Alo detection, ~50% smaller PDFs)\n• Enhanced Home hub, compact 5-tab bottom navigation & streamlined Profile with live Support/Sync\n• Daily telemetry tracking & upgraded security (R8 full obfuscation, TLS cert pinning, proxy bypass)",
+  "releaseNotes": "• Reliable Support & Feedback chat (fixed missing opening message, unread reply tracking, dark-mode bubbles, live 15s polling & timestamps)\n• Daily English Vocabulary studio with cloud sync, quiz, match & pending-edition notice\n• Updated Editorial scraper (no-API Daily Star XML, sharper Prothom Alo detection, ~50% smaller PDFs)\n• Enhanced Home hub, compact bottom nav, daily telemetry & full R8 + TLS cert pinning security",
   "forceUpdate": false
 }
